@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        select {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        a {
+            color: lightblue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .movie-gallery img {
+            height: 300px;
+            margin: 10px;
+            border: 2px solid #fff;
+            border-radius: 8px;
+        }
+      
+        footer {
+            margin-top: 40px;
+            color: aliceblue;
+        }
+    </style>
+
+    <script>
+        function validateForm(event) {
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmpassword").value;
+            const phone = document.getElementById("phone").value;
+            const phoneRegex = /^[6-9]\d{9}$/;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+                event.preventDefault(); 
+                return false;  
+            }
+             if (!phoneRegex.test(phone)) {
+            alert("Phone number must be exactly 10 digits and start with 6, 7, 8, or 9.");
+            event.preventDefault();
+            return false;
+        }
+          
+            
+            return true;
+        }
+        
+    </script>
+</head>
+
+<body>
+
+    <h1><img src="MY MOVIE.png" alt="My Movie Logo"></h1>
+    <h2>Registration</h2>
+
+    <form action="submit.html" method="post" onsubmit="return validateForm(event)">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="confirmpassword">Confirm Password:</label><br>
+        <input type="password" id="confirmpassword" name="confirmpassword" required><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <footer>
+        <p>2025 © MY MOVIES | All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

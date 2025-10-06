@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <title>Movie Download - FAQs</title>
+   <style>
+    .faq-question {
+      cursor: pointer;
+      background: #f1f1f1;
+      padding: 10px;
+      margin: 5px 0;
+      border-left: 4px solid #0077cc;
+    }
+    
+    .faq-answer {
+      display: none;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid #ddd;
+      margin-bottom: 10px;
+    }
+  </style>
+ </head>
+<body>
+
+  
+    <h1>FAQs -MY MOVIE</h1>
+
+    <div>
+<div class="faq-question">➤ How do I download movies from this website? </div>
+<div class="faq-answer">Click on your desired movie, scroll to the download section, and choose your preferred quality and server.</div>
+
+<div class="faq-question">➤ Is it safe to download movies from here? </div>
+<div class="faq-answer">We ensure all files are virus-free. However, it's recommended to use antivirus software and avoid unknown ads or popups.</div>
+
+<div class="faq-question">➤ Are the movies free to download? </div>
+<div class="faq-answer">Yes! All movies on our platform are available for free. No sign-up or payment is required.</div>
+
+<div class="faq-question">➤  What video qualities do you offer? </div>
+<div class="faq-answer">Most movies are available in 480p (mobile), 720p (HD), and 1080p (Full HD). Some new releases may be in 4K.</div>
+
+
+    </div>
+    <script>
+    
+    document.querySelectorAll(".faq-question").forEach(q => {
+      q.addEventListener("click", () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === "block" ? "none" : "block";
+      });
+    });
+   </script>
+<bottom>
+    <p><CENTER> 2025 © MY MOVIES | All Rights Reserved.</CENTER></p>
+    
+</bottom>
+  
+</body>
+</html>
+  
+
+
